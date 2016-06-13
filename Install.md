@@ -1,3 +1,3 @@
-1. Download [here](http://srv.anthilla.com) **new VM updating now, will be available on 31/12/2015**
+1. Download
 2. Unpack
-3. 
+3. run as vm with a sata controller.
